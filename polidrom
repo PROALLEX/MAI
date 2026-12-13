@@ -1,0 +1,10 @@
+stroka = input("строку пж: ")
+print(len(stroka))
+print(stroka.upper())
+if stroka == stroka[::-1]:
+    print("palindrom")
+else:
+    print("ne palindrom")
+print(stroka.replace(" ", "_"))
+glasnye = "аеёиоуыэюяaeiouy"
+print("Количество гласных:", sum(1 for s in stroka.lower() if s in glasnye))
